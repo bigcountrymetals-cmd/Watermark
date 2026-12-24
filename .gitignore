@@ -1,0 +1,17 @@
+# course config files
+*.yaml
+
+# gradle
+.gradle/
+build
+
+
+# idea config
+.idea
+
+# old stages
+/Watermark/*
+!/Watermark/task/
+/Watermark/task/*
+!/Watermark/task/src
+!/Watermark/task/test
